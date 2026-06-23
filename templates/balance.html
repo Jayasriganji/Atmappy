@@ -1,0 +1,19 @@
+{% extends 'dashboard.html'%}
+{% block title %}<title>Deposite</title>{% endblock %}
+{% block content %}
+    <center>
+    <label>Your Balance Amount : {{balance_amount}}</label>
+    {#
+    {% if balance_amount > 500 %}
+        {% if balance_amount <= 1000 %}
+            <p>ok to go</p>
+        {% endif %}
+    <p>Good</p>
+    {% elif balance_amount==500 %}
+    <p>medium</p>
+    {% else %}
+    <p>low</p>
+    {% endif %}
+    #}
+    </center>
+{% endblock %}

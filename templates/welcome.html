@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>welcome</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            margin-top: 100px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            width: 300px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        h1 {
+            margin-bottom: 30px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome to ATM App</h1>
+
+    <!-- Register Button -->
+    <a href ="{{url_for('register')}}"></a><button onclick="window.location.href='/register'">
+        Register
+    </button>
+
+    <!-- Login Button -->
+    <button onclick="window.location.href='/login'">
+        Login
+    </button>
+</div>
+
+</body>
+</html>
